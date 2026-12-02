@@ -1,7 +1,6 @@
 # Aldren Ross — Personal CV
 
-A responsive personal CV for Aldren Ross, a fourth-year Information Technology student at Davao del Norte State College. Based on the supplied Figma references, with navy surfaces and amber accents.
-
+A responsive personal CV for Aldren Ross, a fourth-year Information Technology student at Davao del Norte State College.
 ## Technologies
 Vue 3, Vue Router, Vite, HTML, CSS.
 
