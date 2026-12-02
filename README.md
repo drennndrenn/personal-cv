@@ -4,18 +4,6 @@ A responsive personal CV for Aldren Ross, a fourth-year Information Technology s
 ## Technologies
 Vue 3, Vue Router, Vite, HTML, CSS.
 
-## Development
-Requires Node.js 20.19+ or 22+.
-
-```sh
-npm install
-npm run dev
-npm run build
-npm run preview
-```
-
-On Windows, use `npm.cmd` if PowerShell blocks `npm.ps1`.
-
 ## Structure
 - `src/App.vue`: shared profile header, navigation, footer.
 - `src/main.js`: seven routes, a legacy Achievements redirect, page titles, scroll reset.
